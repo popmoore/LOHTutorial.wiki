@@ -1,0 +1,3 @@
+# UIWindow
+
+UIWindow 本身并不提供可视的内容。所有可视的内容都由root view controller提供。 UIWindow 的主要作用是接收来自UIKit的事件，并传递相关的事件给它的root view controller以及该控制器关联的view。一般情况下，UIKit会为我们初始化一个UIWindow来用。我们也能根据我们的需求来创建新的window。比如我们能给外接设备显示屏创建新的window
