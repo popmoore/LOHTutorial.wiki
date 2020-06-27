@@ -1,1 +1,1 @@
-About UIKit. Thanks for your contributions.
+About iOS app development. Thanks for your contributions.
