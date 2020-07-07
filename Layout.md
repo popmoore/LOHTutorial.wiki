@@ -18,6 +18,14 @@ Auto layout 是一种基于 constraints (内部基于 `layoutSubviews`)的，用
 
 在UIKit中UIView是基础，所有的界面元素都基于UIView。原则上只要我们设定的 constraints 能确定view的position和size就可以完成布局，但是还有一些关键的概念影响这自动布局比如intrinsic content size 和 priorities
 
+主要有一下priorities：
+
+* Constraint priorities
+* Content hugging priorities (值越高越难被拉伸)
+* Compression resistance priorities (值越高越难被压缩)
+
+**在考虑 content hugging 和 compression resistance 时，想象成弹簧或者汽车减震器等可能有助于理解**
+
 <!--
 * Manual layout
   * override `layoutSubviews`
