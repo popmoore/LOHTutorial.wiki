@@ -26,6 +26,12 @@ Auto layout 是一种基于 constraints (内部基于 `layoutSubviews`)的，用
 
 **在考虑 content hugging 和 compression resistance 时，想象成弹簧或者汽车减震器等可能有助于理解**
 
+# Render loop
+
+1. Update constraints: `updateConstraints()`,`setNeedsUpdateConstraints()`,`updateConstraintsIfNeeded()`
+2. Layout: `layoutSubviews()`,`setNeedsLayout()`,`layoutIfNeeded()`
+3. Display: `draw(_:)`,`setNeedsDisplay()`
+
 <!--
 * Manual layout
   * override `layoutSubviews`
